@@ -1,0 +1,1 @@
+curl -v -X POST -d "name=CSRF_Success&age=99&grade=A" -b cookies.txt http://127.0.0.1:5000/add
